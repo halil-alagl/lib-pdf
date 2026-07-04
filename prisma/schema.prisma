@@ -1,0 +1,16 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Book {
+  id            Int      @id @default(autoincrement())
+  title         String
+  content       String
+  pdfPath       String
+  coverImageUrl String?
+  createdAt     DateTime @default(now())
+}
